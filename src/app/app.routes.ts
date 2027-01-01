@@ -10,4 +10,5 @@ export const routes: Routes = [
   { path: 'dashboard', component: HomeComponent },
   { path: 'items', component: ItemsComponent },
   { path: 'details', component: ItemDetailsComponent },
+  { path: '**', redirectTo: '/login' },
 ];
