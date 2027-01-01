@@ -1,4 +1,4 @@
-import { Component, EventEmitter, input, output, OnInit } from '@angular/core';
+import { Component, input, output, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { MatIconModule } from '@angular/material/icon';
@@ -14,7 +14,7 @@ import { OverlayModule } from '@angular/cdk/overlay';
 })
 export class SelectSearchComponent implements OnInit {
   items = input<any[]>([]);
-  itemSelected = output<EventEmitter<any>>();
+  itemSelected = output<any>();
   isOpen = false;
   selectedItem: string | null = null;
   searchTerm = '';
